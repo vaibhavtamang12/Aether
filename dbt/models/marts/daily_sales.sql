@@ -1,0 +1,1 @@
+select cast(order_timestamp as date) as sales_date, count(*) as orders, sum(total_amount) as revenue, avg(total_amount) as average_order_value from {{ ref('stg_orders') }} where order_status <> 'cancelled' group by 1

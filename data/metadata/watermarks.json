@@ -1,0 +1,58 @@
+{
+  "batch_campaigns": {
+    "last_successful_watermark": "1787245514325932030",
+    "records_processed": 4,
+    "run_id": "7b71eea70ae1",
+    "completed_at": "2026-08-20T17:05:14.332959+00:00",
+    "status": "success"
+  },
+  "batch_customer_events": {
+    "last_successful_watermark": "1787245514325932030",
+    "records_processed": 40,
+    "run_id": "7b71eea70ae1",
+    "completed_at": "2026-08-20T17:05:14.334215+00:00",
+    "status": "success"
+  },
+  "batch_customers": {
+    "last_successful_watermark": "1787245514325932030",
+    "records_processed": 12,
+    "run_id": "7b71eea70ae1",
+    "completed_at": "2026-08-20T17:05:14.335322+00:00",
+    "status": "success"
+  },
+  "batch_order_items": {
+    "last_successful_watermark": "1787245514325932030",
+    "records_processed": 46,
+    "run_id": "7b71eea70ae1",
+    "completed_at": "2026-08-20T17:05:14.336523+00:00",
+    "status": "success"
+  },
+  "batch_orders": {
+    "last_successful_watermark": "1787245514325932030",
+    "records_processed": 20,
+    "run_id": "7b71eea70ae1",
+    "completed_at": "2026-08-20T17:05:14.337684+00:00",
+    "status": "success"
+  },
+  "batch_payments": {
+    "last_successful_watermark": "1787245514325932030",
+    "records_processed": 20,
+    "run_id": "7b71eea70ae1",
+    "completed_at": "2026-08-20T17:05:14.340157+00:00",
+    "status": "success"
+  },
+  "batch_products": {
+    "last_successful_watermark": "1787245514325932030",
+    "records_processed": 6,
+    "run_id": "7b71eea70ae1",
+    "completed_at": "2026-08-20T17:05:14.341112+00:00",
+    "status": "success"
+  },
+  "batch_returns": {
+    "last_successful_watermark": "1787245514325932030",
+    "records_processed": 1,
+    "run_id": "7b71eea70ae1",
+    "completed_at": "2026-08-20T17:05:14.341932+00:00",
+    "status": "success"
+  }
+}

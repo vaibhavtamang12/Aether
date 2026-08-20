@@ -1,0 +1,14 @@
+name: ecommerce_customer360
+version: 1.0.0
+config-version: 2
+profile: ecommerce_customer360
+model-paths: [models]
+test-paths: [tests]
+snapshot-paths: [snapshots]
+macro-paths: [macros]
+seed-paths: [seeds]
+models:
+  ecommerce_customer360:
+    staging: {+materialized: view}
+    intermediate: {+materialized: table}
+    marts: {+materialized: table}

@@ -1,0 +1,21 @@
+environment: development
+generator:
+  seed: 42
+  default_customers: 250
+  default_products: 40
+  default_orders: 600
+  default_events: 1200
+storage:
+  root: data
+  bronze: data/lake/bronze
+  silver: data/lake/silver
+  quarantine: data/lake/quarantine
+warehouse:
+  backend: sqlite
+  path: data/warehouse/customer360.db
+streaming:
+  topics: [customer-events, orders, payments, dead-letter]
+  watermark_minutes: 10
+quality:
+  max_null_rate: 0.05
+  churn_days: 90

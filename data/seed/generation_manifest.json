@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "counts": {
+    "customers": 250,
+    "products": 40,
+    "orders": 600,
+    "order_items": 1181,
+    "payments": 600,
+    "returns": 73,
+    "customer_events": 1200,
+    "campaigns": 4
+  }
+}

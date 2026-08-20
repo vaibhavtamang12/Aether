@@ -1,0 +1,1 @@
+select customer_id, min(order_timestamp) as first_order_date, max(order_timestamp) as last_order_date, count(*) as total_orders, sum(total_amount) as total_spend, avg(total_amount) as average_order_value from {{ ref('stg_orders') }} where order_status <> 'cancelled' group by customer_id

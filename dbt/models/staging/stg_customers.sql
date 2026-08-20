@@ -1,0 +1,1 @@
+select customer_id, first_name, last_name, email, country, state, city, customer_status, updated_at from {{ source('silver', 'customers') }}

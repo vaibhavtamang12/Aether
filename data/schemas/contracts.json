@@ -1,0 +1,9 @@
+{
+  "customers": {"key": "customer_id", "required": ["customer_id", "email", "signup_date", "updated_at"]},
+  "products": {"key": "product_id", "required": ["product_id", "product_name", "category_id", "price", "updated_at"]},
+  "orders": {"key": "order_id", "required": ["order_id", "customer_id", "order_timestamp", "total_amount", "updated_at"]},
+  "order_items": {"key": "order_item_id", "required": ["order_item_id", "order_id", "product_id", "quantity", "line_total"]},
+  "payments": {"key": "payment_id", "required": ["payment_id", "order_id", "customer_id", "amount", "transaction_timestamp"]},
+  "returns": {"key": "return_id", "required": ["return_id", "order_id", "order_item_id", "product_id", "quantity"]},
+  "customer_events": {"key": "event_id", "required": ["event_id", "customer_id", "session_id", "event_type", "event_timestamp"]}
+}

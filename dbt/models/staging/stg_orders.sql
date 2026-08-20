@@ -1,0 +1,1 @@
+select order_id, customer_id, cast(order_timestamp as timestamp) as order_timestamp, order_status, cast(total_amount as numeric) as total_amount, updated_at from {{ source('silver', 'orders') }}

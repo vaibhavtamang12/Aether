@@ -1,0 +1,4 @@
+pandas>=2.2
+PyYAML>=6.0
+python-dateutil>=2.9
+requests>=2.32

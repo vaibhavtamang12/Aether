@@ -1,0 +1,12 @@
+environment: production
+storage:
+  backend: s3
+  bucket: ${MINIO_BUCKET}
+warehouse:
+  backend: bigquery
+  project: ${GCP_PROJECT_ID}
+  dataset: customer360
+streaming:
+  delivery: at_least_once
+quality:
+  block_gold_on_critical_failure: true
